@@ -1,5 +1,4 @@
 # Welcome to the My-new-one wiki!
-
 Here is my first text.
 
 ## My First Table
