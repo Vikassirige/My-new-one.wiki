@@ -103,7 +103,23 @@ The HPE Cray XD2000 System is a dense, Multiserve platform that packs incredible
 | Item | Description | Status | Definition |
 --- | --- | --- | --- 
 | 1 | Node 2 UID Button/LED | Solid Blue | Enable Unit Identified |
-|  |  | Flashing Blue | Unit identified by remote command trigger |
-|  |  | Off | Disable Unit Identified |
+| | | Flashing Blue | Unit identified by remote command trigger |
+| | | Off | Disable Unit Identified |
+| 2 | Node 1 UID button/LED | Solid Blue | Enable Unit Identified |
+| | | Flashing Blue | Unit identified by remote command trigger |
+| | | Off | Disable Unit Identified |
+| 3 | Node 2 health LED | Solid green | Operate in normal Status |
+| | | Solid red | System in Urgent Status |
+| | | Flashing red | System in Critical Status |
+| | | Flashing amber | System Degraded |
+| | | Off | System Power OFF |
+| 4 | Node 1 health LED | Solid green | Operate in normal Status |
+| | | Solid red | System in Urgent Status |
+| | | Flashing red | System in Critical Status |
+| | | Flashing amber | System Degraded |
+| | | Off | System Power OFF |
+| 5 | Power supply health LED | Solid green | +12V output ON and OK|
+| | | Off | No AC power to all power supplies |
+
 
 
