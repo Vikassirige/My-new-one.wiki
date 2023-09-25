@@ -274,16 +274,16 @@ The drive cage is structured into two drive boxes. Each drive box is assigned to
 
 
 **1U server SKU**
-*Node 1 > Box 1, drives 1 and 2
-*Node 2 > Box 1, drives 3 and 4
-*Node 3 > Box 2, drives 1 and 2
-*Node 4 > Box 2, drives 3 and 4
+* Node 1 > Box 1, drives 1 and 2
+* Node 2 > Box 1, drives 3 and 4
+* Node 3 > Box 2, drives 1 and 2
+* Node 4 > Box 2, drives 3 and 4
 
 **2U node system**
 
 **2U server SKU**
-*Node 1 > Box 1, drives 1, 2, 3 and 4
-*Node 3 > Box 2, drives 1, 2, 3, and 4
+* Node 1 > Box 1, drives 1, 2, 3 and 4
+* Node 3 > Box 2, drives 1, 2, 3, and 4
 
 ## SFF drive carrier LED
 
@@ -315,6 +315,7 @@ For more DLC details, see HPE Cray XD Direct Liquid Cooling System Site Preparat
 ## Power distribution board module components
 
 | Item | Description |
+--- | ---
 | 1 | Power backplane |
 | 2 | Node connector |
 | 3 | High speed NVMe signal cable connector (option for 8SFF configuration)|
