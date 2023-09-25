@@ -102,7 +102,8 @@ The HPE Cray XD2000 System is a dense, Multiserve platform that packs incredible
 
 | Item | Description | Status | Definition |
 --- | --- | --- | --- 
-
-
+| 1 | Node 2 UID Button/LED | Solid Blue | Enable Unit Identified |
+|  |  | Flashing Blue | Unit identified by remote command trigger |
+|  |  | Off | Disable Unit Identified |
 
 
