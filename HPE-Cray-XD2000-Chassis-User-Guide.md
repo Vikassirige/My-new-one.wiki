@@ -12,7 +12,7 @@ The HPE Cray XD2000 System is a dense, Multiserve platform that packs incredible
 * HPE Cray XD295v Server-2U, dual-processor AMD server node
 * HPE Cray XD220v Server-1U, dual-processor Intel server node
 
-> Note: Do not merge XD220v server with XD225v/XD295v server in the same chassis.
+> NOTE: Do not merge XD220v server with XD225v/XD295v server in the same chassis.
 
 # Component identification  
 ## System components
@@ -325,3 +325,300 @@ For more DLC details, see HPE Cray XD Direct Liquid Cooling System Site Preparat
 | 7 | Left and right ear – UID connectors Component |
 
 # Operations
+
+## Power up the server
+
+**About this task**
+
+HPE Cray XD2000 series chassis firmware will not initiate an automatic power-up sequence when the servers are installed.
+Use one of the following methods to power up each server:
+
+* Use a virtual power button selection through BMC.
+* Press and release the Power On/Standby button.
+
+When the server goes from standby mode to full power mode, the server power LED changes from amber to green.
+
+## Power down the server
+
+Before powering down the server for any upgrade or maintenance procedures, perform a backup of critical server data and programs.
+
+> IMPORTANT: When the server is in standby mode, auxiliary power is still being provided to the system.
+
+To power down the server, use one of the following methods:
+* Press and release the Power On/Standby button.
+
+  This method initiates a controlled shutdown of applications and the OS before the server enters standby mode.
+* Press and hold the Power On/Standby button for more than 4 seconds to force the server to enter standby mode.
+
+  This method forces the server to enter standby mode without properly exiting applications and the OS. If an application stops responding, you can use this method to force a shutdown.
+* Use a virtual power button selection through BMC.
+
+This method initiates a controlled remote shutdown of applications and the OS before the server enters standby mode.
+
+Before proceeding, verify that the server is in standby mode by observing that the system power LED is amber.
+
+## Power capping
+
+Server power capping is useful when you want to hold the actual used system power to a specific amount. This amount might be lower than what the system configuration might maximally use. The power capping feature in the HPE Cray XD2000 series chassis operates at the server enclosure (chassis) level.
+
+## Remove the hot-plug drive
+
+**About this task**
+
+The SFF U.2 NVMe drives use the common carrier.
+
+> CAUTION: To prevent improper cooling and thermal damage, do not operate the system unless all bays are populated with either a component or a blank.
+
+**Procedure**
+1. Back up all the server data on the drive.
+2. Determine the status of the drive from drive LED definition.
+3. Press the handle release button (callout 1), and then use the drive handle to pull the drive out of the bay (callout 2).
+
+
+
+## Remove the power supply
+
+> CAUTION: Do not mix power supplies with different efficiency and wattage in the chassis. Install only one type of power supply. Verify that all power supplies have the same part number and label color. The system becomes unstable and may shut down when it detects mismatched power supplies.
+
+Before removing the power supply, note the configuration and possible impact to the system.
+
+* If two power supplies are installed, removal or failure of one of the power supplies might result in throttling or shutdown of the server nodes.
+* Power supply 2 is hot-swappable only if power supply 1 is installed.
+
+1. Press the retaining clip along the direction of the arrow.
+2. Pull up the handle.
+3. Pull out the power supply at the same time.
+
+   The power supply takes considerable force to remove.
+
+## Remove the server blank
+
+**About this task**
+
+> CAUTION: To prevent improper cooling and thermal damage, do not operate the system unless all bays are populated with either a component or a blank.
+
+**Procedure**
+
+1. Press and hold the server blank latch.
+2. Slide the server blank out of the bay.
+
+## Remove the server
+
+**About this task**
+
+> CAUTION: To avoid accidentally dropping the server, observe the following:
+> * Always support the bottom of the server when removing and sliding it into the server bay.
+> * Do not use the release lever as a handle to carry the server.
+
+**Procedure**
+
+1. **Power down the server.**
+2. Make sure that the server Do not remove when POWER BUTTON LED is green.
+
+
+3. If installed, disconnect the tube set.
+4. Disconnect all peripheral cables from the server.
+5. Remove the server:
+
+   a. Loosen the release lever thumbscrew (callout 1).
+
+   b. Use the release lever to pull the server out of the bay (callout 2).
+
+
+6. Place the server on a flat, level work surface.
+
+## Extend the chassis from the rack
+
+**Prerequisites**
+
+> WARNING: To reduce the risk of personal injury or equipment damage, be sure that the rack is adequately stabilized before extending a component from the rack.
+
+Before you perform this procedure, make sure that you have a T-25 Torx screwdriver available.
+
+**Procedure**
+
+1. If the chassis has a DLC-enabled server installed—a server that uses a cooling loop instead of a heatsink—do the following:
+
+   a. **Power down the server.**
+
+   b. Disconnect each power cord from the power source.
+
+   c. Disconnect each power cord from the chassis.
+
+   d. Disconnect the tube set.
+
+   e. Disconnect all peripheral cables from the servers and chassis.
+
+2. Loosen the bezel ear screw.
+3. Use the bezel ear screw to pull the chassis out of the rack until the rack rail lock is engaged.
+
+## Remove the chassis from the rack
+
+**Prerequisites**
+
+> WARNING: To reduce the risk of personal injury or equipment damage, be sure that the rack is adequately stabilized before extending a component from the rack.
+
+* Before you perform this procedure, make sure that you have a T-25 Torx screwdriver available.
+* Before you perform this procedure, review the:
+  - **Rack warnings and cautions**
+  - **Server warnings and cautions**
+
+* A fully populated chassis is heavy. Hewlett Packard Enterprise recommends removing the external chassis components before removing the chassis from the rack.
+
+**Procedure**
+
+1. **Power down the server.**
+2. Remove all power: 
+
+   a. Disconnect each power cord from the power source. 
+
+   b. Disconnect each power cord from the chassis. 
+
+3. If installed, disconnect the tube set.
+4. Disconnect all peripheral cables from the servers and chassis.
+5. Label the drives before removing them. The drives must be returned to their original location.
+6. Remove all drives.
+7. Remove all power supplies.
+8. If installed, remove all server blanks.
+9. Remove all servers.
+10. **Extend the chassis from the rack:**
+
+    a. Loosen the bezel ear screw (callout 1).
+
+    b. Use the bezel ear latches to pull the chassis out of the rack until the rack rail lock is engaged (callout 2).
+
+
+
+11. Remove the chassis from the rack:
+
+    a. Press and hold the chassis release latches (callout 1).
+
+    b. Slide the chassis out of the rack (callout 2).
+
+
+12. Place the chassis on a sturdy, level surface.
+
+## Remove the chassis cover
+
+**Prerequisites**
+
+> WARNING: To reduce the risk of personal injury from hot surfaces, allow the drives and the internal system components to cool before touching them.
+
+> CAUTION: To prevent damage to electrical components, take the appropriate anti-static precautions before beginning any installation, removal, or replacement procedure. Improper grounding can cause electrostatic discharge.
+
+**About this task**
+
+Before you perform this procedure, make sure that you have a T-10 Torx screwdriver available.
+
+**Procedure**
+1. **Power down the servers**
+2. Remove all power:
+
+   a. Disconnect each power cord from the power source.
+
+   b. Disconnect each power cord from the chassis.
+
+3. If installed, disconnect the tube set.
+4. Disconnect all peripheral cables from the servers and chassis.
+5. Do one of the following:
+
+   a. **Extend the chassis from the rack.**
+
+   b. **Remove the chassis from the rack.**
+
+6. Remove the chassis cover:
+
+   a. Loosen the screws (callout 1).
+
+   b. To disengage the chassis cover from the chassis, slide the panel towards the rear chassis and lift it up off the chassis (callout 2).
+
+
+
+## Install the chassis cover
+
+**Prerequisites**
+
+Before you perform this procedure, make sure that you have a T-10 Torx screwdriver available.
+
+**Procedure**
+
+1. Place the chassis cover on top of the chassis (callout 1).
+2. Tighten the screws (callout 2).
+
+3. Perform the post-installation or maintenance steps for chassis cover removal.
+
+## Install the chassis into the rack
+
+**Prerequisites**
+
+* Before you perform this procedure, make sure that you have a T-25 Torx screwdriver available.
+* Before you perform this procedure, review the:
+  - **Rack warnings and cautions**
+  - **Server warnings and cautions**
+
+**Procedure**
+
+1. Slide the chassis into the rack (callout 1) until the bezel ears are flushed against the rack columns (callout 2).
+
+2. Install the following components:
+
+   a. Install all drives.
+
+   b. Install all power supplies.
+
+   c. If removed, install all server blanks.
+
+   d. Install all servers.
+
+3. Connect all peripheral cables to the servers and chassis.
+4. If removed, connect the tube set.
+5. Connect each power cord to the chassis.
+6. Connect each power cord to the power source.
+7. Employ industry best practices in routing and managing the rear panel cables and power cords.
+8. Secure the chassis to the rack:
+
+   a. Open the bezel ear latch.
+
+   b. Tighten the bezel ear screw.
+
+
+9. **Power up the server.**
+
+## Install the server blank
+
+**Procedure**
+
+1. Put the other side of the latch on the server blank on the left edge of the chassis (callout 1).
+2. Slide the server blank into the bay (callout 2).
+
+## Install the server 
+
+**About this task**
+
+> CAUTION: To avoid accidentally dropping the server, observe the following:
+> * Always support the bottom of the server when removing and sliding it into the server bay.
+> * Do not use the release lever as a handle to carry the server.
+> * Check that all node cover screws are fixed well before you plug node server into the chassis slot.
+> * Check high speed NVMe signal cable connector location before you plug node server into the chassis slot.
+
+**Procedure**
+
+1. Determine the correct orientation for the server installation.
+2. If you are installing a server in a system that is operational with fewer than four servers, remove the server blank.
+3. Install the server:
+
+   a. Slide the server into the chassis (callout 1).
+
+   b. Close the release lever (callout 2).
+
+   c. Tighten the release lever thumbscrew (callout 3).
+Operations
+
+
+4. Connect all peripheral cables to the server.
+5. If removed, connect the tube set.
+6. **Power up the server.**
+
+
+# Setup
+
