@@ -622,3 +622,219 @@ Operations
 
 # Setup
 
+## General site planning
+
+Before you begin installing the HPE Cray XD2000 System, Hewlett Packard Enterprise recommends that you plan and coordinate the installation process with an authorized HPE representative or partner. Proper planning provides a more efficient installation process and leads to greater availability, reliability, and serviceability of the system.
+
+## Optional service
+
+Hewlett Packard Enterprise support services help you keep your servers up and running with support packages tailored specifically for HPE Cray XD systems. Hewlett Packard Enterprise support services let you integrate both hardware and software support into a single package. A number of service level options are available to meet your business and IT needs.
+
+Hewlett Packard Enterprise support services offer upgraded service levels to expand the standard product warranty with easy-to-buy, easy-to-use support packages that will help you make the most of your server investments. Some of the Hewlett Packard Enterprise support services for hardware, software or both are:
+
+* Critical–Suitable for products used for business-critical purposes.
+  - Provides 24x7 remote support, outage management process for critical cases, and 6-Hour Call-to-Repair (CTR) hardware onsite and parts coverage
+
+* Essential - Suitable for products used for business-sensitive purposes.
+  - Provides 24x7 remote support and 4-hour hardware onsite and parts coverage
+
+* Basic–Suitable for products used for business-tolerant purposes.
+  - Provides 9x5 remote support and next business day hardware onsite and parts coverage
+
+* Defective Media Retention (DMR) and Comprehensive Defective Media Retention (CDMR) versions of the above service levels are available.
+
+  Parts Exchange version of Essential and Basic are available on some products.
+
+* Hewlett Packard Enterprise Education Services–Help train your IT staff.
+
+For more information on Hewlett Packard Enterprise support services, see the Hewlett Packard Enterprise website.
+
+## Compiling the documentation
+
+The documentation, while delivered individually and in various formats, works as a system. Consult these documents before attempting installation. These documents provide the required important safety information and decision-making steps for the configuration. To access these documents, see the Hewlett Packard Enterprise website (https://www.hpe.com/info/CrayXD2000-docs).
+
+## Initial system installation
+
+Depending on your technical expertise and the complexity of the product, for the initial system installation, select one of the following options:
+
+* Ordering the **HPE Installation Service**
+* **Setting up the system**
+
+### HPE Installation Service
+
+HPE Installation Service provides basic installation of Hewlett Packard Enterprise branded equipment, software products, as well as HPE-supported products from other vendors that are sold by HPE or by HPE authorized resellers. The Installation Service is part of a suite of HPE deployment services that are designed to give users the peace of mind that comes from knowing that their HPE and HPE-supported products have been installed by an HPE specialist.
+
+The HPE Installation Service provides the following benefits:
+
+* Installation by an HPE authorized technical specialist.
+* Verification prior to installation that all service prerequisites are met.
+* Delivery of the service at a mutually scheduled time convenient to your organization.
+* Allows your IT resources to stay focused on their core tasks and priorities.
+* Full coverage during the warranty period for products that require installation by an HPE authorized technical specialist.
+
+For more information on the features, limitations, provisions, and ordering information of the HPE Installation Service, see this Hewlett Packard Enterprise website:
+
+https://www.hpe.com/support/installation-service
+
+### Setting up the system
+
+**Prerequisites**
+
+Before setting up the chassis, do the following:
+
+* Verify that your OS or virtualization software is supported:
+
+| | |
+--- | ---
+| Microsoft | - Windows 2019 |
+| | - Windows 2022 |
+|Red Hat | - RHEL 8 [8.6]|
+| | - RHEL 9 [9.0] |
+| SUSE | - SLES 15 [SP4]|
+| | - SLES Next [Next SP1]|
+|Canonical | Ubuntu 22 [22.04 LTS] |
+| VMware | - VMWare 7 [7.0 U3, currently w/ patch P04] |
+| | - VMWare 8 [8.0] |
+
+* Check the boot settings. The boot mode is configured through UEFI. For more information, see HPE Cray XD2000 System UEFI User Guide on **https://www.hpe.com/info/CrayXD2000-docs.**
+
+* Read the safety and compliance information on the HPE website:
+  **https://www.hpe.com/support/safety-compliance-enterpriseproducts**
+* Read the system operational requirements.
+* Read the warnings and cautions for:
+  - Rack warnings and cautions
+  - Server warnings and cautions
+
+**Procedure**
+
+1. Unbox the chassis and verify the contents:
+
+   * Chassis
+   * Power cord
+   * Rack rail kit (optional)
+   * Documentation
+
+2. Remove the following components:
+   A fully populated chassis is heavy. Hewlett Packard Enterprise recommends removing the external chassis components before installing the chassis into the rack.
+
+   a. Remove all drives.
+
+   b. Remove all power supplies.
+
+   c. If installed, remove all server blanks.
+
+   d. Remove all servers.
+
+3. Install the rack rails and install the chassis into the rack.
+   For installation instructions, see the HPE Cray XD2000 Chassis User Guide.
+4. (Optional) Install the server hardware options.
+   For installation instructions, see the server user guide on the HPE website:
+   **https://www.hpe.com/info/CrayXD2000-docs**
+5. Install the following components:
+
+   a. Install all servers.
+
+   b. If removed, install all server blanks.
+
+   c. Install all power supplies.
+
+   d. Install all drives.
+
+6. Connect all peripheral cables to the servers and chassis.
+7. If the chassis has a DLC-enabled server installed—a server that uses a cooling loop instead of a heatsink—connect the tube set.
+8. Connect each power cord to the chassis.
+9. Connect each power cord to the power source.
+10. Power up the server.
+11. Configure the servers.
+    For more information, see the server user guide on the HPE website:
+    **https://www.hpe.com/info/CrayXD2000-docs**
+12. To experience quicker service and more efficient support, register the system at the HPE website:
+    ** https://myenterpriselicense.hpe.com.**
+
+## Operational requirements
+
+### Site requirements
+
+The server must be located in a computer room or server room. The room must:
+
+* Be only accessible to authorized technicians trained the room restriction reasons and precautions.
+* Be within an area that is ideally locked or at minimum not accessible to unauthorized personnel.
+
+### Space and airflow requirements
+
+To allow for servicing and adequate airflow, observe the following space and airflow requirements when deciding where to install a rack:
+
+* Leave a minimum clearance of 63.5 cm (25 in) in front of the rack.
+* Leave a minimum clearance of 76.2 cm (30 in) behind the rack.
+* Leave a minimum clearance of 121.9 cm (48 in) from the back of the rack to the back of another rack or row of racks.
+
+Hewlett Packard Enterprise servers draw in cool air through the front door and expel warm air through the rear door. Therefore, the front and rear rack doors must be adequately ventilated to allow ambient room air to enter the cabinet, and the rear door must be adequately ventilated to allow the warm air to escape from the cabinet.
+
+> CAUTION: To prevent improper cooling and damage to the equipment, do not block the ventilation openings.
+
+When vertical space in the rack is not filled by a server or rack component, the gaps between the components cause changes in airflow through the rack and across the servers. Cover all gaps with blanking panels to maintain proper airflow.
+
+> CAUTION: Always use blanking panels to fill empty vertical spaces in the rack. This arrangement ensures proper airflow. Using a rack without blanking panels results in improper cooling that can lead to thermal damage.
+
+> CAUTION: If a third-party rack is used, observe the following additional requirements to ensure adequate airflow and to prevent damage to the equipment:
+* Front and rear doors — If the 42U rack includes closing front and rear doors, you must allow 5,350 sq cm (830 sq in) of holes evenly distributed from top to bottom to permit adequate airflow (equivalent to the required 64 percent open area for ventilation).
+* Side — The clearance between the installed rack component and the side panels of the rack must be a minimum of 7 cm (2.75 in).
+
+### Temperature requirements
+
+To ensure continued safe and reliable equipment operation, install or position the system in a well-ventilated, climate-controlled environment.
+
+The maximum recommended ambient operating temperature (TMRA) for most server products is 35°C (95°F). The temperature in the room where the rack is located must not exceed 35°C (95°F).
+
+> CAUTION: To reduce the risk of damage to the equipment when installing third-party options:
+* Do not permit optional equipment to impede airflow around the server or to increase the internal rack temperature beyond the maximum allowable limits.
+* Do not exceed the manufacturer’s TMRA.
+ 
+### Power requirements
+
+Installation of this equipment must comply with local and regional electrical regulations governing the installation of IT equipment by licensed electricians. This equipment is designed to operate in installations covered by NFPA 70, 1999 Edition (National Electric Code) and NFPA-75, 1992 (code for Protection of Electronic Computer/Data Processing Equipment). For electrical power ratings on options, refer to the product rating label or the user documentation supplied with that option.
+
+> WARNING: To reduce the risk of personal injury, fire, or damage to the equipment, do not overload the AC supply branch circuit that provides power to the rack. Consult the electrical authority having jurisdiction over wiring and installation requirements of your facility.
+
+> CAUTION: Protect the server from power fluctuations and temporary interruptions with a regulating UPS. This device protects the hardware from damage caused by power surges and voltage spikes and keeps the server in operation during a power failure.
+
+### Grounding requirements
+
+* The building installation must provide a means of connection to protective earth.
+* The equipment must be connected to that means of connection.
+* A service person must check whether the socket-outlet from which the equipment is to be powered provides a connection to the building protective earth. If the outlet does not provide a connection, the service person must arrange for the installation of a protective earthing conductor from the separate protective earthing terminal to the protective earth wire in the building.
+
+### Device bay thermal requirements
+
+Operate the chassis only when a device or blank is installed in all device bays. Before powering up the chassis, be sure to do the following:
+
+* Install a drive or drive blank into all drive bays.
+* Install a server or a blank into all server bays.
+* Install a power supply or power supply blank into all power supply bays.
+
+## Rack warnings and cautions
+
+> WARNING: To reduce the risk of personal injury or equipment damage when unloading a rack:
+> * At least two people are needed to safely unload the rack from the pallet. An empty 42U rack can weigh as much as 115 kg (253 lb), can stand more than 2.1 m (7 ft) tall, and might become unstable when being moved on its casters.
+> * Never stand in front of the rack when it is rolling down the ramp from the pallet. Always handle the rack from both sides.
+
+> WARNING: When all components are removed, the system weighs 12.46 kg (27.47 lbs). When all components are installed, the system can weigh up to 48.3 kg (106.50 lb).
+> Before configuring your rack solution, be sure to check the rack manufacturer weight limits and specifications. 
+> Failure to do so can result in physical injury or damage to the equipment and the facility.
+
+> WARNING: To reduce the risk of personal injury or damage to the equipment, be sure that:
+> * The rack has anti-tip measures in place. Such measures include floor-bolting, anti-tip feet, ballast, or a combination as specified by the rack manufacturer and applicable codes.
+> * The leveling jacks (feet) are extended to the floor.
+> * The full weight of the rack rests on the leveling jacks (feet).
+> * The stabilizing feet are attached to the rack if it is a single-rack installation.
+> * The racks are coupled together in multiple rack installations.
+
+> WARNING: The chassis is heavy. To reduce the risk of personal injury or damage to the equipment, do the following:
+> * Observe local occupational health and safety requirements and guidelines for manual material handling.
+> * Get help to lift and stabilize the product during installation or removal, especially when the product is not fastened to the rails. Recommends that a minimum of two people are required for all rack server installations. A third person may be required to help align the server if the server is installed higher than chest level.
+> * Use caution when installing the server in or removing the server from the rack; it is unstable when not fastened to the rails.
+> * Adequately stabilized the chassis before extending a component outside the rack. Extend only one component at a time. The rack might become unstable if more than one component is extended.
+> * Do not stack anything on top of rail-mounted component or use it as a work surface when extended from the rack.
+
+> WARNING: The rack rails form only a shelf for the chassis to rest on. The chassis is not attached to the rails by any other means. Slipping and falling chassis will cause bodily injury or damage the chassis, so use extreme care when pulling the chassis out from the rack. Hewlett Packard Enterprise is not responsible for any injury or damage caused by the mishandling of the chassis.
+
